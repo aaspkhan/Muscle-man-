@@ -1,0 +1,7 @@
+{
+  "name": "Muscle Man Fitness",
+  "description": "A modern, high-energy website for Muscle Man Fitness in Neyveli, featuring class schedules and trainer profiles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
